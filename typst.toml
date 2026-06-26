@@ -1,0 +1,11 @@
+[package]
+name = "cosine-similarity-matrix"
+version = "0.1.0"
+entrypoint = "cosine-similarity-matrix.typ"
+authors = ["William John Holden"]
+license = "MIT"
+description = "Formats a cosine similarity matrix from columns."
+repository = "https://github.com/wjholden/cosine-similarity-matrix"
+categories = ["components", "visualization"]
+disciplines = ["mathematics", "computer-science"]
+exclude = ["example.pdf", "example.typ"]
