@@ -1,4 +1,4 @@
-#import "cosine-similarity-matrix.typ": cs, csmgram, dot, norm, scale
+#import "cosine-similarity-matrix.typ": cs, csmgram, dot, norm, standardize_vector
 
 = Cosine Similarity Matrix
 
@@ -15,6 +15,17 @@ Cosine similarity matrix for $bold(a) = vec(1, 2, 3)$, $bold(b) = vec(4, 5, 6)$,
 
 #figure(
   csmgram(
+    ($bold(a)$, $bold(b)$, $bold(c)$, $bold(d)$, $bold(e)$),
+    (1, 2, 3),
+    (4, 5, 6),
+    (-7, 8, -9),
+    (1, -4, 1),
+    (1, 2, -3),
+  ),
+)<fig:cosine-similarity>
+
+#figure(
+  csmgram(
     labels,
     ..vectors,
   ),
@@ -24,7 +35,7 @@ Cosine similarity matrix for $bold(a) = vec(1, 2, 3)$, $bold(b) = vec(4, 5, 6)$,
 What happens when you standardize the values?
 
 #figure(
-  csmgram(labels, ..scale(..vectors)),
+  csmgram(labels, ..standardize_vector(..vectors)),
   caption: [The result is very different when we standardize the vectors.
     This is same operation as `scale` in R, where we subtract the mean and divide by the standard deviation.],
 )

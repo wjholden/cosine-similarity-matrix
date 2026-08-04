@@ -19,7 +19,7 @@
   dot(a, b) / (norm(a) * norm(b))
 }
 
-#let scale(..x) = {
+#let standardize_vector(..x) = {
   let x = x.pos() // change arguments to array of arrays
   let m = x.at(0).len() // number of components in each column
   let n = x.len() // number of columns
